@@ -1,11 +1,11 @@
 <?php
 // Ubah data di bawah ini sesuai data kamu sendiri
-$nama   = "Nama Kamu";
-$alamat = "Alamat Kamu";
-$email  = "emailkamu@student.pens.ac.id";
-$fb     = "http://fb.com/usernamekamu";
+$nama   = "Ryu";
+$alamat = "Perum ITS Surabaya";
+$email  = "dhoto@pens.ac.id";
+$fb     = "http://fb.com/iseng4h";
 $foto   = "foto.jpg";      // letakkan file foto di folder yang sama dengan bio.php
-$footer = "- Nama Panggilan -";
+$footer = "- Iseng4h -";
 ?>
 <!DOCTYPE html>
 <html lang="id">
